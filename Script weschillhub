@@ -1,0 +1,30 @@
+-- Wesley Hub
+
+local player = game.Players.LocalPlayer
+local char = player.Character or player.CharacterAdded:Wait()
+local UIS = game:GetService("UserInputService")
+
+local savedPosition = nil
+local infiniteJump = false
+
+-- GUI
+local ScreenGui = Instance.new("ScreenGui", game.CoreGui)
+ScreenGui.Name = "WesleyHub"
+
+local Frame = Instance.new("Frame", ScreenGui)
+Frame.Size = UDim2.new(0,200,0,230)
+Frame.Position = UDim2.new(0.4,0,0.3,0)
+Frame.BackgroundColor3 = Color3.fromRGB(40,40,40)
+Frame.Active = true
+Frame.Draggable = true
+
+local Title = Instance.new("TextLabel", Frame)
+Title.Size = UDim2.new(1,0,0,30)
+Title.Text = "Wesley Hub"
+Title.BackgroundColor3 = Color3.fromRGB(20,20,20)
+Title.TextColor3 = Color3.new(1,1,1)
+
+-- Infinite Jump
+local JumpBtn = Instance.new("TextButton", Frame)
+JumpBtn.Size = UDim2.new(1,-20,0,30)
+JumpBtn.Position = UDim2.new(0,10,0,40)
